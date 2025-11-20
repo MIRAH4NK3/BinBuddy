@@ -1,0 +1,7 @@
+{
+  "name": "BinBuddy",
+  "description": "Instantly identify waste items and find the right bin based on local German waste management rules.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
